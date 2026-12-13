@@ -7,7 +7,7 @@
 
 ## AI Tools Used
 - **Gemini:** Used for workflow guidance, UI/code review, Git/GitHub push steps, and documentation drafting.
-- *(Add any other AI tool you used here, e.g., GitHub Copilot in VS Code, ChatGPT, etc., or remove if not used.)*
+
 
 ## Summary of AI Assistance
 1. **App UI & Screens:** Used AI assistance to structure screens and layouts (such as the Home screen, subject list, study space/chat, history, and settings).
